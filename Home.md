@@ -44,6 +44,6 @@ En appuyant sur “Assign Color By Parent” l’addon liste dans la console les
 Ensuite, il applique à chacun une couleur aléatoire en fonction du groupe avec son parent
 La matérial créer est nommé “parent_name”.material de manière uniforme
 
-Ex : Ici 3 parents et donc, 3 material
+Ex : Ici 3 parents et donc 3 materials
 
 ![AfterMatApply](https://user-images.githubusercontent.com/130780191/233319991-0051c5c1-ef47-487a-a01c-a622db04238b.png)

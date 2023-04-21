@@ -5,7 +5,7 @@
 Cet addon est pour l'instant composé de plusieurs addons permettant de choisir quelles options sont voulus : 
 * Reduce Polygon : Addon de base embarquant le panel de gestion, embarque les fonctionnalité de base d'optimisation du nombre de polygon
 * Nomenclature Order : Permet d'organiser la hiérarchie des objets en fonction d'une nomenclature définis
-* Optimize Cylinder : Partie en WIP, peret l'optimisation de polygon sur le cylindre (méthode différente des autres obj), demande encore des réglages
+* Optimize Cylinder : Partie en WIP, permet l'optimisation de polygon sur le cylindre (méthode différente des autres obj), demande encore des réglages
 * Change Color By Parent : Addon indépendant avec son propre pannel de gestion, permet d'assigner aléatoirement des couleurs aux différents obj en fonction de leurs tris dans la hiérarchie (une couleur est choisi pour chaque parent et appliqué à ses enfants)
 
 ## Reduce Polygon
